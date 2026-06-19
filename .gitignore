@@ -98,3 +98,16 @@ mlruns/
 # =========================
 *.tmp
 *.bak
+
+# Videos
+*.mp4
+*.mov
+*.avi
+
+# ML outputs / datasets
+results/
+*.jsonl
+
+# Large data
+data/
+datasets/
