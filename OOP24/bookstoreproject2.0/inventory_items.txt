@@ -1,0 +1,7 @@
+Star Wars, 20, 18.0
+StarTrek, 30, 16.0
+Chemistry Is Fun, 20, 82.0
+Pastels, 30, 12.99
+Bookmarks, 55, 5.00
+Coffee Cake, 15, 7.0
+hats, 2

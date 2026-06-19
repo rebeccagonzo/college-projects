@@ -1,0 +1,246 @@
+WEBVTT
+
+1
+00:00:02.260 --> 00:00:04.963
+Rebecca Gonzalez: Hello, Rebecca! Here I'm going to be
+
+2
+00:00:05.860 --> 00:00:14.900
+Rebecca Gonzalez: Describing the refactorization of our calculator Ui project that we were given as an assignment within our OP. Class.
+
+3
+00:00:16.650 --> 00:00:34.645
+Rebecca Gonzalez: so overall we're supposed to be explaining the panel dot add method and how we refactored it as well as the dot. Add action listener and how we refactored it all these were initially enca encapsulated within the calculator. Ui! You see here within the actual calculator.
+
+4
+00:00:35.170 --> 00:00:44.979
+Rebecca Gonzalez: But now we have then separated them into their own or the buttons on the actual calculator. We have then now separated them into their own files.
+
+5
+00:00:45.000 --> 00:00:51.206
+Rebecca Gonzalez: So first I will be showing you what the actual calculator does running some simple
+
+6
+00:00:51.730 --> 00:00:53.425
+Rebecca Gonzalez: you know, type of
+
+7
+00:00:54.500 --> 00:00:59.100
+Rebecca Gonzalez: little calculations within the calculator. So here is our calculator.
+
+8
+00:00:59.742 --> 00:01:03.120
+Rebecca Gonzalez: The numbers are the only colored ones, because
+
+9
+00:01:03.400 --> 00:01:12.919
+Rebecca Gonzalez: for other people's issues, the Mac isn't really good with the coloring as it is on windows, but nevertheless, we can still calculate
+
+10
+00:01:13.560 --> 00:01:20.859
+Rebecca Gonzalez: simple calculation. So 4 times 4 is obviously 16, 6 times 3 is obviously 18
+
+11
+00:01:22.410 --> 00:01:25.980
+Rebecca Gonzalez: and we can also do like for
+
+12
+00:01:26.030 --> 00:01:32.750
+Rebecca Gonzalez: minus 2, which is 2, and then we can clear the calculator. We could do sign of 3.
+
+13
+00:01:33.600 --> 00:01:36.420
+Rebecca Gonzalez: Which is this clear? The calculator? We could
+
+14
+00:01:36.830 --> 00:01:44.639
+Rebecca Gonzalez: do 4 and square it. Simple calculations can be done on the calculator. So that way
+
+15
+00:01:44.660 --> 00:01:52.549
+Rebecca Gonzalez: a a user is able to actually, you know, calculate anything they they want, using these set operators so
+
+16
+00:01:52.840 --> 00:02:06.721
+Rebecca Gonzalez: to dive into the actual refractorization of the calculator. We first, wanted to tackle the buttons of the calculator, which is obviously the primitive operators, the trig, the trig inverse, the unary
+
+17
+00:02:07.130 --> 00:02:32.120
+Rebecca Gonzalez: buttons, as well as clear, and the number buttons in general, and how we did this was that we followed the usage of the extras extraction method. Excuse me, and actually keeping things modular and more concise into their own individual files so that way. We can then see if anything is wrong with specific operator buttons. We can then go into their respective files and see what's
+
+18
+00:02:32.120 --> 00:02:33.759
+Rebecca Gonzalez: wrong. And so.
+
+19
+00:02:33.920 --> 00:02:53.519
+Rebecca Gonzalez: for instance, the binary primitive binary class deals with both the buttons and panel associated with these operator buttons, and it follows the polymorphism. As it you could see, it extends to J panel, so it it potentially can inherit aspects or attributes of a panel
+
+20
+00:02:53.905 --> 00:03:17.010
+Rebecca Gonzalez: and the extraction method is seen here. So calculator Ui initially had the initializations of these add sub multiplication and division and equal buttons. But now we have them just in their respective file of the primitive binary java file again to keep things more concise and a lot easier to handle. If any type of errors
+
+21
+00:03:17.330 --> 00:03:30.339
+Rebecca Gonzalez: happen to occur. And then we have obviously the action listener which is the constructor or constructor. Excuse me of the actual class itself. We have the decided layout that we have all came together.
+
+22
+00:03:30.690 --> 00:03:33.989
+Rebecca Gonzalez: Obviously we wanted the and we're test
+
+23
+00:03:34.315 --> 00:03:51.330
+Rebecca Gonzalez: to give the primary binary buttons, a more vertical layout. So that's why we chose the rows to be 5 and the calls just to be one. So obviously all the buttons are displayed in one single line, and then we up refactored that add dot, add action, listener, which is seen here.
+
+24
+00:03:51.990 --> 00:03:55.599
+Rebecca Gonzalez: and we pass in the listener.
+
+25
+00:03:55.830 --> 00:04:18.831
+Rebecca Gonzalez: which is then seen in our calculator, ui dot Java, which I will then well show in a second, and we also have a color which is more up seen on is more available, seen on a windows rather than a mac, and then we also have the refactorization of the Add Dot panel, which is now displayed here, or panel dot, add, which is now displayed here.
+
+26
+00:04:19.430 --> 00:04:22.350
+Rebecca Gonzalez: and just adds them to their own respective panel.
+
+27
+00:04:22.640 --> 00:04:37.540
+Rebecca Gonzalez: So that way a user is obviously allowed to press the button and actually, obtain their actions associated, which is here but also obviously adds them to their respective panel, and then, finally, we have a getter method
+
+28
+00:04:38.610 --> 00:04:52.930
+Rebecca Gonzalez: us which is utilizing calculator ui, which I will show in a second in order to obtain like specific actions associated with the buttons. To like. Obviously add button will add 2 integers together, 3 plus 3, 6, and so on, and so forth, and you'll see the the utilization of that in a second
+
+29
+00:04:53.858 --> 00:04:58.880
+Rebecca Gonzalez: and then this type of layout follows with with or throughout the
+
+30
+00:05:01.750 --> 00:05:21.690
+Rebecca Gonzalez: buttons. So, for instance, again, Trig buttoner follow the same layout. You're sending J. Panel, following the polymorphism attribute of refactorization as well as the extraction method necessary to keep things more modular and concise, and, you know, able to maintain the program in its entirety. So again assigned Co sign button to coast
+
+31
+00:05:22.040 --> 00:05:25.067
+Rebecca Gonzalez: or yeah, sign to sign tan, tan or tan buttons
+
+32
+00:05:25.400 --> 00:05:32.579
+Rebecca Gonzalez: again implemented an action listener. So that way. The actual action associated with the button is passed in through
+
+33
+00:05:32.780 --> 00:05:36.839
+Rebecca Gonzalez: this constructor again. Set background, color more
+
+34
+00:05:37.525 --> 00:05:44.454
+Rebecca Gonzalez: or more possibly seen in a windows computer rather than a mac. And again, the panel dot add
+
+35
+00:05:45.110 --> 00:06:10.240
+Rebecca Gonzalez: is seen here rather than within calculator. Ui. Again, a lot more concise and able to maintain the program. We see the getter methods that is seen. So that way we can obtain the information associated with each button within calculator ui in a more concise fashion rather than just doing it all in its entirety within calculator ui. This is seen throughout the buttons. The same type of layout. Obviously
+
+36
+00:06:10.861 --> 00:06:33.129
+Rebecca Gonzalez: specific buttons require specific layout. So we chose the flow lay layout for some of these buttons in particular, so the number and clear buttons follow a flow layout as the other buttons follow a grid layout just to maintain some type of like attractiveness to the Ui but they follow the same type of pattern in it.
+
+37
+00:06:33.270 --> 00:06:38.689
+Rebecca Gonzalez: following the polymorphism, J. Panel the extraction. So that way we can actually
+
+38
+00:06:39.090 --> 00:06:47.839
+Rebecca Gonzalez: keep things concise, as said previously. But now, diving into the calculator ui, we're actually doing the
+
+39
+00:06:48.750 --> 00:06:52.427
+Rebecca Gonzalez: I forget what it's called it is, I believe it is called the
+
+40
+00:06:53.090 --> 00:06:55.170
+Rebecca Gonzalez: action or
+
+41
+00:06:55.960 --> 00:06:57.690
+Rebecca Gonzalez: the
+
+42
+00:06:58.120 --> 00:06:59.570
+Rebecca Gonzalez: replace class.
+
+43
+00:06:59.680 --> 00:07:01.780
+Rebecca Gonzalez: Replace cat class with class
+
+44
+00:07:01.900 --> 00:07:10.429
+Rebecca Gonzalez: object, I believe. It is seen here within the calculator. Ui. I highlighted it just in case to confirm my thoughts.
+
+45
+00:07:10.810 --> 00:07:33.129
+Rebecca Gonzalez: So that way we're actually obtain passing in this, which is associated with the actual constructor of each and every button, button, slash panel file. So that way we're able to actually obtain related information to the buttons. So obviously the action associated with the buttons as well as what the buttons actually are. We need that, and we are then adding them to the
+
+46
+00:07:33.130 --> 00:07:42.960
+Rebecca Gonzalez: overall display of the of the calculator. So that way. Obviously, the the user of the calculator is able to press these buttons. And obviously.
+
+47
+00:07:43.270 --> 00:07:47.844
+Rebecca Gonzalez: it's more for attraction. Well, the actual utilization of the calculator.
+
+48
+00:07:49.017 --> 00:07:51.139
+Rebecca Gonzalez: And so these
+
+49
+00:07:51.690 --> 00:07:56.470
+Rebecca Gonzalez: are used later down here, displaying within, like a normal calculator
+
+50
+00:07:56.720 --> 00:08:18.667
+Rebecca Gonzalez: again, with the clear button as well. Pretty simple things happening here. It's not until well, also to mention in a knit we don't have anything because we have refactored all the statements that were once previously in it. So like the panel dot, add, and the dot, add action. Listener. These were all previously seen in the init method. Now that we have
+
+51
+00:08:19.120 --> 00:08:33.449
+Rebecca Gonzalez: we've acted everything, and everything is more in their respective files. So that way things are more maintainable, maintainable, concise and clear. Based on the overall like specific operations that are happening within the calculator. So obviously.
+
+52
+00:08:33.700 --> 00:08:40.929
+Rebecca Gonzalez: things are kept to their own thing, action performed, or this, if these, if statements now your
+
+53
+00:08:41.039 --> 00:08:51.189
+Rebecca Gonzalez: class objects are seen, and so are the getter methods associated with each of these classes. So binary panel, which is obviously an instance of the primitive binary class, which is like the add.
+
+54
+00:08:51.510 --> 00:08:55.979
+Rebecca Gonzalez: multiply, subtract, divide, and the get. Add button, which is the initial
+
+55
+00:08:56.442 --> 00:09:02.490
+Rebecca Gonzalez: one of the first, like getter methods that we use. We are just testing, you know, to see if actual, you know.
+
+56
+00:09:02.910 --> 00:09:17.346
+Rebecca Gonzalez: or the Associated action will work. If you know, or if this ad is pressed, then we can then add the 2 integers that are in the display, and so on, and so forth. Same with subtraction. Multiply, and all the other
+
+57
+00:09:17.790 --> 00:09:23.079
+Rebecca Gonzalez: objects that are seen throughout this as well, basically maintaining
+
+58
+00:09:23.540 --> 00:09:35.950
+Rebecca Gonzalez: the actual usability of the calculator. If it can actually conduct these actions. Or you know, if a certain button is pressed, so if add is pressed, then Alice, like again values within the calculator, will then be added
+
+59
+00:09:37.730 --> 00:09:52.639
+Rebecca Gonzalez: and then overall. I think that's all we did the revactorization just trying to keep things a lot more concise and a lot more readable for the actual programmer itself. Just so we can individually handle the plethora of buttons that is seen within
+
+60
+00:09:52.810 --> 00:09:54.812
+Rebecca Gonzalez: the actual calculator.
+
+61
+00:09:55.740 --> 00:09:57.359
+Rebecca Gonzalez: but yeah, I thought.
+

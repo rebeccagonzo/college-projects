@@ -1,0 +1,21 @@
+Thank you for the detailed explanation of your modifications to the App.java and InventoryMgnt.java files. It seems like you've made several significant changes to enhance the functionality of the bookstore inventory management system.
+
+Here's a summary of the key points you covered:
+
+Reading from File: You modified the program to read inventory information from a file (inventory_items.txt) rather than hardcoding it. This adds flexibility and scalability to the program.
+
+Populating Inventory: You populate the inventory with items read from the file, creating InventoryItem objects and printing out their details.
+
+Utilizing HashMaps: You use HashMaps to efficiently manage and retrieve inventory items and product information. The productMap maps product names to product objects, while productInfoMap maps product names to availability and pricing information.
+
+Sales Transactions: You simulate sales transactions by decrementing the quantity of items sold from the inventory and printing out the results, indicating whether the sale was successful or not.
+
+Searching for Items: You implemented a search feature that allows users to search for specific items in the inventory by their name. If the item is found, its details are printed; otherwise, an error message is displayed.
+
+Exception Handling: You handle exceptions such as ProductNotFoundException and IllegalArgumentException gracefully, providing informative error messages to the user.
+
+Reflection: You demonstrate the use of reflection by printing out the class name of the Sales object.
+
+Decrementing Quantity: You ensure that the quantity of items is decremented correctly during sales transactions, handling cases where the requested quantity exceeds the available quantity.
+
+Overall, your modifications improve the usability, functionality, and robustness of the bookstore inventory management system. Great job on the detailed explanation! If you have any specific questions or need further assistance with your code, feel free to ask.
