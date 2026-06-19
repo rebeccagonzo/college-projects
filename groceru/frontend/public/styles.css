@@ -1,0 +1,863 @@
+ body { 
+    padding:0;
+    margin:0;
+    height: 100%;
+}
+/******************General table styling*****************/
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+    background-color: #E1F1DF;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #A7D8B8;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: #F4FBF1;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #D9ECD8;
+}
+
+table tbody tr:hover {
+    background-color: #B2D8A8;
+}
+/*******************************************************/
+/***************** Nav bar styling *********************/
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar nav {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 5px 45px;
+    height: 45px;
+    font-family: "Maitree", serif;
+    background-color: #F5F5F5;
+}
+
+.logo {
+    font-size: 20px;
+    color: #1F3A2A;
+}
+
+.navbar-actions { 
+    display: flex; 
+    gap: 10px;
+}
+
+.navbar button {
+    padding: 8px 16px;
+    font-size: 16px; 
+    cursor: pointer; 
+    border: none;
+    border-radius: 10px; 
+    background-color: #1F3A2A;
+    color: #F5F5F5; 
+    font-weight: 600;
+    transition: background-color 0.3s; 
+    font-family: "Maitree", serif;
+}
+
+.navbar button:hover {
+    background-color: #375e47; /* Hover effect */
+}
+/*************************************************************/
+
+/***************** Landing page styling *********************/
+.landing-container { 
+    font-family: "Maitree", serif;
+    text-align: center;
+}
+.landing-tagline { 
+    font-size: 125%;
+    color: #1F3A2A;
+}
+.landing-photo img { 
+    width: 100%; 
+}
+.landing-features { 
+    display: flex; 
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 10px 70px 10px;
+}
+.landing-card { 
+    background-color: #E9E8DF;
+    border-radius: 10px;;
+    height: 250px;
+    width: 225px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    font-weight: 600;
+    font-size: 20px;
+}
+.landing-card img { 
+    margin-top: 20px;
+    margin-bottom: 15px;
+    height: 120px;
+    width:120px;
+}
+.landing-info-container {
+    position: relative;
+    width: 100%; 
+    height: auto;
+}
+.about-container {
+    position: relative; 
+    width: 100%;
+    height: 1107px; 
+}
+.about-box {
+    position: absolute;
+    width: 70%;
+    height: 497px;
+    left: 0px;
+    top: 20px;
+    background-color: #1F3A2A;
+    padding: 40px; /* Adjust padding to add more space inside the box */
+    box-sizing: border-box;
+}
+.about-photo {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    right:0;
+    top: 50px;
+}
+.about-photo img {
+    width: 100%; 
+    height: auto
+}
+.about-text {
+    margin-left: 100px;
+    color: #E9E8DF;
+}
+.about-text h1{
+    text-align:left; 
+}
+.about-text p {
+    font-size: 25px;
+    text-align:justify;
+}
+/*************************************************************/
+/******************Login/Register page styling ************************/
+.login-wrapper { 
+    display: flex;
+    justify-content: center;
+    background-color: #E9E8DF;
+    height: auto; /* Adjust height dynamically */
+    min-height: 100vh;
+}
+.login-container { 
+    text-align: left;
+    max-width: 90%;
+    width: 40%;
+    height: 55%;
+    padding: 40px;
+    margin-top: 70px;
+    font-family: "Maitree", serif;
+    border-radius: 10px;
+    background-color: #F5F5F5;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+.login-container label {
+    display: block;     
+    margin-bottom: 5px; 
+    font-weight: 600;
+}
+
+.login-container div {
+    margin-bottom: 15px;
+}
+
+.login-container input {
+    width: 100%;      
+    padding: 8px;          
+    box-sizing: border-box; 
+    border-radius: 10px;
+}
+.login-container button { 
+    margin-top:15px;
+    margin-bottom: 10px;
+    width: 100%; 
+    font-family: "Maitree", serif;
+    font-weight: 900;
+    font-size: 18px;
+    background-color: #1F3A2A;
+    color:#F5F5F5;
+    border-radius: 10px;
+    border: none;
+}
+.login-container button:hover {
+    cursor:pointer;
+    background-color: #375e47;
+}
+.forgot-pword { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.forgot-pword a{ 
+    color: black;
+    font-weight: 500;
+}
+.forgot-pword a:hover{ 
+    color: #375e47;
+}
+/*************************************************************/
+
+/******************Inventory page styling ******************/
+
+.inventory-container { 
+    font-family: "Maitree", serif;
+    font-weight:500;
+    background-color: #E9E8DF;
+    height: auto; /* Adjust height dynamically */
+    min-height: 100vh;
+    border:solid, #E9E8DF;
+}
+
+.inventory-container button { 
+    font-family: "Maitree", serif;
+    font-weight: 600;
+    background-color: #D9D9D9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    gap: 7px;
+    border:solid, #1F3A2A;
+}
+.inventory-container button:hover {
+    background-color: #375e47; 
+    color:#f6f6ea;
+    cursor: pointer;
+}
+
+.inventory-welcome { 
+    text-align: center;
+    font-size: small;
+    border-radius: 20px;
+    max-width: 90%;
+    height: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #1F3A2A;
+}
+    
+
+.inventory-options-and-table { 
+    background-color: #629584;
+    padding: 20px; 
+    border-radius: 10px;
+    max-width: 85%;
+    height:auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    position: relative; /* Set to relative or absolute */
+    z-index: 1; 
+}
+
+.inventory-actions { 
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+.inventory-edit-buttons { 
+    display: flex; 
+    flex-direction: row;
+    gap: 10px; 
+}
+.inventory-table-options { 
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-left: 65px;
+    background-color: #356958;
+    border-radius: 10px;
+    max-width: fit-content;
+    padding: 10px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+}
+.pluss-sign, .filter { 
+    height: 20px; 
+    width: 20px;
+}
+.modal-content { 
+    width: fit-content;
+    padding: 15px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+    background-color: #356958;
+    margin-left: 65px;
+    font-weight: 600; 
+    color:#F5F5F5;
+    margin-top: 5px;
+    font-size: 15px; 
+}
+.modal-content p { 
+    margin:0;
+}
+.modal-content label { 
+    margin-right: 5px;
+}
+.modal-content select { 
+    font-family: "Maitree", serif;
+    border-radius: 10px;
+}
+
+
+.inventory-table { 
+    background-color: #b1d49c;
+    max-width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+
+    background-color: transparent; /* Override background if needed */
+    padding: 0; /* Remove any extra padding */
+    border-radius: 0; /* Remove or adjust the border radius */
+    box-shadow: none; /* Remove or adjust the shadow */
+}
+.inventory-table table{ 
+    width: 100%;
+    min-width: 100%;
+    max-height:min-content;
+    padding: 20px; 
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.inventory-table th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+.inventory-table tr {
+    align-items: center;
+    text-align: center;
+}
+
+.inventory-info { 
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+
+.inventory-add-new-row { 
+    margin-left: auto;
+    margin-right: auto;
+    width:100%;
+    display: flex; 
+    flex-direction: row;
+    justify-content: center;
+}
+
+.inventory-add-submit { 
+    max-width:fit-content;
+    margin-left: 50px;
+    margin-top: 20px; 
+}
+.error-message-wrap { 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    max-width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Error message styling */
+.error-message {
+    color: #ff4d4d; /* Red color for errors */
+    background-color: #fff0f0; /* Lighter red background */
+    border: 1px solid #ffd6d6; /* Lighter border */
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    max-width: 300px;
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+  }
+  
+  /* Success message styling */
+  .success-message {
+    color: #4caf50; /* Green color for success */
+    background-color: #f1f8f2; /* Lighter green background */
+    border: 1px solid #d4e8d5; /* Lighter border */
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    max-width: 300px;
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+  }
+  
+/********************Profile Page************************************/
+.profile-page {
+    font-family: "Maitree", serif;
+    background-color: #E9E8DF;
+    min-height: 100vh;
+    padding: 20px; /* Optional: Add some padding if needed */
+}
+
+.profile-table {
+    width: 100%;
+    max-width: 600px;
+    font-size: 14px;
+    border-collapse: collapse;
+    margin: 10px auto;
+    border: none; /* Remove the border from the entire table */
+    background-color: #fff; /* Set a neutral background if needed */
+}
+/********************************************************************************/
+
+/**************** Shelf Life Tooltip Styling *************************************/
+.shelf-life-tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+.shelf-life-content {
+    display: inline-block;
+    max-width: 250px; 
+    max-height: 150px;
+    overflow-y: auto;
+    padding: 10px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+    font-size: 0.9em;
+    background-color: #fff;
+    color: #333;
+    text-align: left;
+    border-radius: 5px;
+    position: absolute;
+    z-index: 1;
+    top: 30px;
+    left: 0;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+/********************************************************************************/
+
+/****************************** Grocery List Page Styling *******************************/
+.grocery-container {
+    font-family: "Maitree", serif;
+    font-weight:500;
+    background-color: #E9E8DF;
+    height: auto; /* Adjust height dynamically */
+    min-height: 100vh;
+    border:solid, #E9E8DF;
+}
+
+.grocery-container button {
+    font-family: "Maitree", serif;
+    font-weight: 600;
+    background-color: #D9D9D9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    gap: 7px;
+    border:solid, #1F3A2A;
+}
+
+.grocery-container button:hover {
+    background-color: #375e47; 
+    color:#f6f6ea;
+    cursor: pointer;
+}
+
+.grocery-welcome {
+    text-align: center;
+    font-size: small;
+    border-radius: 20px;
+    max-width: 90%;
+    height: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #1F3A2A;
+}
+
+.grocery-options-and-table {
+    background-color: #629584;
+    padding: 20px; 
+    border-radius: 10px;
+    max-width: 85%;
+    height:auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    position: relative; /* Set to relative or absolute */
+    z-index: 1; 
+}
+
+.grocery-table-options {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-left: 65px;
+    background-color: #356958;
+    border-radius: 10px;
+    max-width: fit-content;
+    padding: 10px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+}
+
+.grocery-table {
+    background-color: #b1d49c;
+    max-width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+
+    background-color: transparent; /* Override background if needed */
+    padding: 0; /* Remove any extra padding */
+    border-radius: 0; /* Remove or adjust the border radius */
+    box-shadow: none; /* Remove or adjust the shadow */
+}
+
+.grocery-table table {
+    width: 100%;
+    min-width: 100%;
+    max-height:min-content;
+    padding: 20px; 
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.grocery-table th, .grocery-table td {
+    padding: 8px;
+    text-align: center;
+}
+
+/* Error Message */
+.error-message-wrap {
+    display: flex;
+    justify-content: center;
+    max-width: 85%;
+    margin: 0 auto;
+}
+
+.error-message {
+    font-family: "Maitree", serif;
+    font-weight: 500;
+    color: #F6F6EA;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    max-width: fit-content;
+    background-color: #2C3E50;
+    position: absolute;
+    z-index: 10;
+    padding: 5px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/********************************************************************************/
+/******************Grocery form styling******************************************/
+.grocery-form { 
+    max-width: 60%;
+}
+/****************************** Recipe Bot Styling *******************************/
+
+.chatbot-container {
+    font-family: "Maitree", serif;
+    position: absolute;
+    top: 150px; /* Adjust this value to move the chatbot lower */
+    right: 20px; /* Keep it on the far right */
+    z-index: 1000; /* Ensure it appears on top of other elements */
+    width: 400px; /* Set a fixed width for consistency */
+    background-color: #fff; /* Optional: Give it a background */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for better visibility */
+    border-radius: 8px; /* Optional: Rounded corners */
+    overflow: hidden; /* Ensure content stays inside */
+}
+
+.button-container {
+    font-family: "Maitree", serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #e9ecef;
+    z-index: 1010;
+}
+.button-container .welcome-button {
+    font-family: "Maitree", serif;
+    margin: 0 auto; /* Center this button */
+}
+
+.button-container .close-button {
+    font-family: "Maitree", serif;
+    margin-left: auto; /* Pushes the close button to the far right */
+}
+
+/* Style for the scrollable modal inside the chatbot */
+.chatbot-container .scrollable-modal {
+    font-family: "Maitree", serif;
+    max-height: 600px; /*Limit height */
+    overflow-y: auto; /*Enable scrolling for content */
+    padding: 10px; /*Add padding for better spacing */
+    padding-bottom: 200px;
+
+}
+/* Add some space between links */
+.scrollable-modal ul li {
+    font-family: "Maitree", serif;
+    margin-bottom: 20px; /* Ensure consistent spacing between items */
+}
+/******************************RECIPES***************************************************/
+.fern-color-table img {
+    max-width: 100px;
+    max-height: 100px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.fern-color-table img:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+/* Recipe Journal Container */
+.recipe-journal-container {
+    font-family: "Maitree", serif;
+    background-color: #E9E8DF;
+    color: rgb(3, 3, 3);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.recipe-welcome {
+    text-align: center;
+    font-size: small;
+    border-radius: 20px;
+    max-width: 90%;
+    height: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #1F3A2A;
+}
+
+/* Button Styles */
+.generate-recipes-button {
+    font-family: "Maitree", serif;
+    font-weight: 600;
+    color: rgb(3, 3, 3);
+    padding: 10px 20px;
+    border:solid, #1F3A2A;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.generate-recipes-button:hover {
+    background-color: #1e4019;
+    color: #f3f7f2;
+}
+
+.delete-button {
+    background-color: #D9D9D9;
+    font-weight: 600;
+    font-family: "Maitree", serif;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    color: #375e47;
+}
+.cook-now-button {
+    background-color: #D9D9D9;
+    font-family: "Maitree", serif;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: solid #1F3A2A;
+}
+.cook-now-button:hover {
+    background-color: #1e4019;
+    color: #f3f7f2;
+}
+/* Table Styles */
+.recipes-table {
+    font-weight: 500;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.recipes-table th, .recipes-table td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #b1d49c;
+}
+
+.recipes-table th {
+    color: rgb(0, 0, 0);
+}
+h1, h2 {
+    color: #000000;
+}
+
+/*********************************************************************************/
+.missing-ingredient-form {
+    font-family: "Maitree", serif;
+    font-weight: 500;
+    background-color:#b3d8a8;
+    padding: 20px;
+    border-radius: 8px;
+    border:#356958;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.missing-ingredient-form h3 {
+    font-family: "Maitree", serif;
+    color: #000000; /* Complementary dark text color */
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.missing-ingredient-form .subtext {
+    font-family: "Maitree", serif;
+    font-size: 14px;
+
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.ingredient-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #367533;
+}
+
+.ingredient-row label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #000000;
+}
+
+.ingredient-row input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    font-size: 14px;
+    border: 1px solid #D1D1D1;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.ingredient-row input[type="number"]:focus {
+    border-color: #367533; /* Accent color */
+    outline: none;
+}
+
+.ingredient-row input[type="checkbox"] {
+    accent-color: #265023; 
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.add-to-grocery-button {
+    background-color: #D9D9D9; 
+    font-family: "Maitree", serif;
+    font-weight: 500;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 14px; /* Reduced font size */
+    padding: 8px 12px; /* Reduced padding */
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+    margin-top: 20px; /* Add spacing between button and form elements */
+}
+
+.add-to-grocery-button:hover {
+    background-color: #1e4019; /* Slightly darker green */
+    color: #f3f7f2;
+}
+
+.add-to-grocery-button:active {
+    transform: scale(1);
+    background-color: #163015;
+}
+
+/* Success message styling */
+.recipe-success-message {
+    color: #ffffff; /* Green color for success text */
+    background-color: #2C3E50; /* Light green background */
+    border: #ffd6d6; /* Subtle border */
+    padding: 12px 16px; /* Padding for text area */
+    border-radius: 8px; 
+    font-weight: 500;
+    max-width: fit-content;
+    text-align: center;
+    position: fixed;
+    top: 15%; /* Placement from the top */
+    left: 50%; /* Centered horizontally */
+    transform: translate(-50%, -50%); /* Adjusted centering */
+    transition: opacity 0.4s ease, transform 0.4s ease; /* Smooth animation */
+    opacity: 0; /* Start hidden */
+    z-index: 1000; /* Ensure it’s above other content */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Slight shadow for depth */
+}
+.recipe-success-message.show {
+    opacity: 1; /* Fully visible */
+    transform: translate(-50%, -40%); /* Slight upward animation on display */
+}
+/*********************************************************************************/
